@@ -9,6 +9,8 @@ This wiki will serve as a guide and entry point to the app. Also project roadmap
 * Building API Client
 * Test on Emulator / Device
 * Development Workflow
+* Best Practices
+* Event Bus
 
 ## Prerequisites
 
