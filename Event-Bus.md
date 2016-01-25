@@ -37,4 +37,4 @@ We will use [Otto](http://square.github.io/otto/) event bus in our application. 
    bus.unregister(this);
    ```
 
-   This way you are safe that no other listeners would get fired unknowingly.
+   This way you are safe that no other listeners would get fired unknowingly. You can use Android activity lifecycle method `onPause()` or `onDestroy()` to unregister the listeners.
