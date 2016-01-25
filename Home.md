@@ -5,12 +5,12 @@ This wiki will serve as a guide and entry point to the app. Also project roadmap
 * Installations
 * Project Structure
 * Dependencies
-* Building Screens
 * Building API Client
 * Test on Emulator / Device
 * Development Workflow
 * Best Practices
 * Event Bus
+* Tutorials
 
 ## Prerequisites
 
