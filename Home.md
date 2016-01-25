@@ -2,11 +2,10 @@ This wiki will serve as a guide and entry point to the app. Also project roadmap
 
 ## Contents
 
-* Installations
-* Project Structure
-* Dependencies
-* Building API Client
-* Test on Emulator / Device
+* [Installations](Installations)
+* [Project Structure](Project-Structure)
+* [Dependencies](Dependencies)
+* [Building API Client](Building-API-Client)
 * Development Workflow
 * Best Practices
 * Event Bus
